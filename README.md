@@ -1,16 +1,12 @@
-<img src="frontend/app/icon.svg" width="64" alt="AEGIS">
+# ![AEGIS · Financial operations sandbox](cover.svg)
 
-[Quick start](#run-on-windows-x64) · [Demo](#five-minute-walkthrough) · [API](docs/api.md) · [Design](docs/architecture/README.md) · [Tests](docs/testing.md)
+**Trace a payment from request to ledger.** AEGIS links each synthetic transfer to a risk decision, a balanced journal entry and a Kafka event. Pause the notification worker and watch the projection catch up after restart.
 
-# AEGIS
-
-**Intelligence. Security. Reliability.** · [Русская версия](README.ru.md)
-
-AEGIS is a local financial operations sandbox. Follow a synthetic payment from an idempotent API request to a risk decision, a balanced journal pair and a Kafka delivery. Put the notification worker offline, continue processing payments and watch the projection catch up after restart.
+[Quick start](#run-on-windows-x64) · [Demo](#five-minute-walkthrough) · [API](docs/api.md) · [Design](docs/architecture/README.md) · [Tests](docs/testing.md) · [Русская версия](README.ru.md)
 
 **Scope** · Working portfolio preview. Two Java processes share PostgreSQL. All funds, organizations and addresses are fictional. No external bank or payment integration. See [verification](docs/testing.md), [implementation status](DEVELOPMENT_STATUS.md) and [security boundaries](SECURITY.md).
 
-![Dashboard with real PostgreSQL data](docs/media/dashboard.png)
+![Dashboard with synthetic payments stored in PostgreSQL](docs/media/dashboard.png)
 
 ## Run on Windows x64
 

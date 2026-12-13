@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img">
+<title>AEGIS — FINANCIAL OPERATIONS</title>
+<rect width="1200" height="280" rx="18" fill="#0b1019"/>
+<path d="M61 75h35" stroke="#40e0bc" stroke-width="5"/>
+<text x="114" y="82" font-family="monospace" font-size="21" letter-spacing="3" font-weight="bold" fill="#40e0bc">FINANCIAL OPERATIONS</text>
+<text x="55" y="201" font-family="Arial,Helvetica,sans-serif" font-size="104" letter-spacing="-2" font-weight="bold" fill="#f0f5ff">AEGIS</text>
+<g transform="translate(986 128) scale(1.0)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="2.2" opacity="0.40"/></g>
+<g transform="translate(986 128) scale(0.917)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="2.399127589967285" opacity="0.46"/></g>
+<g transform="translate(986 128) scale(0.834)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="2.637889688249401" opacity="0.52"/></g>
+<g transform="translate(986 128) scale(0.751)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="2.9294274300932095" opacity="0.58"/></g>
+<g transform="translate(986 128) scale(0.6679999999999999)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="3.293413173652695" opacity="0.64"/></g>
+<g transform="translate(986 128) scale(0.585)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="3.760683760683761" opacity="0.70"/></g>
+<g transform="translate(986 128) scale(0.502)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#40e0bc" stroke-width="4.382470119521913" opacity="0.76"/></g>
+<g transform="translate(986 128) scale(0.41899999999999993)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#6a9eff" stroke-width="5.250596658711219" opacity="0.82"/></g>
+<g transform="translate(986 128) scale(0.33599999999999997)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#6a9eff" stroke-width="6.547619047619049" opacity="0.88"/></g>
+<g transform="translate(986 128) scale(0.253)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#6a9eff" stroke-width="8.695652173913045" opacity="0.94"/></g>
+<g transform="translate(986 128) scale(0.16999999999999993)"><path d="M0 -112L123 -73V-8Q122 83 0 133Q-122 83 -123 -8V-73Z" fill="none" stroke="#6a9eff" stroke-width="12.941176470588243" opacity="1.00"/></g>
+<path d="M752 128h115m238 0h95" fill="none" stroke="#40e0bc" stroke-width="2" opacity="0.55"/>
+<circle cx="777" cy="128" r="5" fill="#6a9eff" opacity="1"/>
+<circle cx="817" cy="128" r="5" fill="#6a9eff" opacity="1"/>
+<circle cx="1156" cy="128" r="5" fill="#6a9eff" opacity="1"/>
+</svg>
