@@ -25,17 +25,20 @@ jobs:
         run: |
           export DB_PASSWORD=$(openssl rand -hex 20)
           export DEMO_PASSWORD=$(openssl rand -hex 20)
+          echo "::add-mask::$DEMO_PASSWORD"
+          echo "::add-mask::$DB_PASSWORD"
           docker compose up --build -d
           for i in {1..90}; do curl -fsS http://127.0.0.1:3000/api/token -o /dev/null && break; sleep 2; done
+          curl -fsS http://127.0.0.1:3000/api/token -o /dev/null
           cd frontend
           npx playwright install --with-deps chromium
           npx playwright test console.spec.ts
-      - uses: aquasecurity/trivy-action@0.33.1
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: aegis-api:latest
           severity: CRITICAL,HIGH
           format: table
-      - uses: aquasecurity/trivy-action@0.33.1
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: aegis-web:latest
           severity: CRITICAL,HIGH
