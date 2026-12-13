@@ -1,0 +1,8 @@
+$ErrorActionPreference='Stop'
+$env:OTEL_EXPORTER_OTLP_ENDPOINT='http://127.0.0.1:4318'
+$env:OTEL_TRACES_EXPORTER='otlp'
+$env:OTEL_LOGS_EXPORTER='none'
+$env:OTEL_METRICS_EXPORTER='none'
+$env:OTEL_INSTRUMENTATION_SPRING_SCHEDULING_ENABLED='false'
+$env:OTEL_INSTRUMENTATION_COMMON_MESSAGING_EXPERIMENTAL_RECEIVE_TELEMETRY_ENABLED='false'
+$agent='-javaagent:.tools/opentelemetry-javaagent-2.34.0.jar'

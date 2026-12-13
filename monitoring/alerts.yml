@@ -1,0 +1,9 @@
+groups:
+  - name: availability
+    rules:
+      - alert: AegisDown
+        expr: up{job="aegis"} == 0
+        for: 1m
+      - alert: DeliveryBacklog
+        expr: kafka_consumer_fetch_manager_records_lag_max > 1000
+        for: 2m

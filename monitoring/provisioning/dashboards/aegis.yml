@@ -1,0 +1,6 @@
+apiVersion: 1
+providers:
+  - name: AEGIS
+    type: file
+    options:
+      path: $DASHBOARD_DIR

@@ -1,0 +1,12 @@
+.tools/
+.env*
+!.env.example
+target/
+node_modules/
+.next/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+.local/
+*.pid

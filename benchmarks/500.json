@@ -1,0 +1,27 @@
+{
+  "http_req_duration": {
+    "avg": 3.487650833000138,
+    "med": 3.0482,
+    "p(95)": 5.642109999999998,
+    "p(99)": 8.259689999999987,
+    "max": 50.4858
+  },
+  "http_req_failed": {
+    "passes": 0,
+    "fails": 7503,
+    "rate": 0
+  },
+  "http_reqs": {
+    "rate": 498.1643410897182,
+    "count": 7503
+  },
+  "checks": {
+    "rate": 1,
+    "passes": 7501,
+    "fails": 0
+  },
+  "iterations": {
+    "count": 7501,
+    "rate": 498.0315503817109
+  }
+}

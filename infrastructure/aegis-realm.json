@@ -1,0 +1,60 @@
+{
+  "realm": "aegis",
+  "enabled": true,
+  "displayName": "AEGIS Sandbox",
+  "resetPasswordAllowed": true,
+  "bruteForceProtected": true,
+  "registrationAllowed": false,
+  "smtpServer": {
+    "host": "127.0.0.1",
+    "port": "1025",
+    "from": "aegis@example.invalid"
+  },
+  "clients": [
+    {
+      "clientId": "aegis",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "redirectUris": [
+        "http://127.0.0.1:3000/api/login/oauth2/code/keycloak"
+      ],
+      "webOrigins": [
+        "http://127.0.0.1:3000"
+      ],
+      "attributes": {
+        "pkce.code.challenge.method": "S256"
+      },
+      "protocolMappers": [
+        {
+          "name": "aegis audience",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "config": {
+            "included.client.audience": "aegis",
+            "access.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "34e1ed28-a1b0-4bdb-bc39-766f32c4157a",
+      "username": "analyst",
+      "firstName": "Demo",
+      "lastName": "Analyst",
+      "email": "analyst@example.invalid",
+      "emailVerified": true,
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "${DEMO_PASSWORD}",
+          "temporary": false
+        }
+      ]
+    }
+  ]
+}

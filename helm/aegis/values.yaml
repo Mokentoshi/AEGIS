@@ -1,0 +1,14 @@
+secret: aegis-config
+components:
+  api:
+    image: aegis-api:0.1.0
+    port: 8080
+    health: /actuator/health
+  worker:
+    image: aegis-api:0.1.0
+    port: 8081
+    health: /actuator/health
+  web:
+    image: aegis-web:0.1.0
+    port: 3000
+    health: /
